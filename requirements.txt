@@ -1,0 +1,5 @@
+numpy
+pyxdf
+pyqtgraph
+PyQt6
+pyinstaller

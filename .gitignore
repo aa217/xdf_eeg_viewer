@@ -1,0 +1,20 @@
+# Build artefacts
+build/
+dist/
+*.manifest
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+venv/
+env/
+
+# Recordings: keep participant data out of the published repo
+data/
+*.xdf
+*.xdfz
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
